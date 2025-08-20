@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jahdi’el Arrington</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white font-sans">
+
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-center items-center text-center bg-cover bg-center px-4" style="background-image: url('images/jahdiel-runway.jpg');">
+  <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">Jahdi’el Arrington</h1>
+  <h3 class="text-xl md:text-2xl mb-6 text-gray-200">Model. Artist. Style.</h3>
+  <div class="flex flex-col sm:flex-row gap-4">
+    <button class="bg-white text-black rounded-2xl px-6 py-3 font-semibold hover:bg-gray-200">Explore My Work</button>
+    <button class="bg-transparent border border-white rounded-2xl px-6 py-3 font-semibold flex items-center justify-center gap-2 hover:bg-white hover:text-black">
+      <svg class="w-5 h-5" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> Listen to My Music
+    </button>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="grid md:grid-cols-2 gap-10 p-6 sm:p-12 bg-neutral-900 items-center">
+  <img src="images/jahdiel-portrait.jpg" alt="Jahdi’el Portrait" class="rounded-2xl shadow-lg w-full object-cover" />
+  <div class="flex flex-col justify-center text-center md:text-left">
+    <h2 class="text-3xl font-bold mb-4">About Jahdi’el</h2>
+    <p class="text-gray-300 mb-6 leading-relaxed">Jahdi’el Arrington is a rising star whose artistry, style, and presence seamlessly cross the worlds of fashion, music, and culture. With an unmatched drive and eye for excellence, he is shaping his own legacy as both a trendsetter and a creative force.</p>
+    <button class="bg-white text-black w-fit self-center md:self-start rounded-2xl px-6 py-3 font-semibold">Learn More</button>
+  </div>
+</section>
+
+<!-- Spotlight Section -->
+<section class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 p-6 sm:p-12 bg-black">
+  <div class="bg-neutral-900 rounded-2xl shadow-lg flex flex-col items-center text-center p-6">
+    <img src="images/jahdiel-nyfw.jpg" alt="NYFW" class="rounded-xl mb-4 w-full object-cover" />
+    <h3 class="text-xl font-bold mb-2">Modeling</h3>
+    <p class="text-gray-400 mb-4">A powerful presence on the runway, Jahdi’el has graced New York Fashion Week with charisma and versatility.</p>
+    <button class="border border-gray-600 rounded-2xl text-white px-6 py-3 hover:bg-white hover:text-black">View Portfolio</button>
+  </div>
+  <div class="bg-neutral-900 rounded-2xl shadow-lg flex flex-col items-center text-center p-6">
+    <img src="images/jahdiel-music.jpg" alt="Music" class="rounded-xl mb-4 w-full object-cover" />
+    <h3 class="text-xl font-bold mb-2">Music</h3>
+    <p class="text-gray-400 mb-4">As a rapper, Jahdi’el blends raw storytelling with rhythm and authenticity.</p>
+    <button class="border border-gray-600 rounded-2xl text-white px-6 py-3 flex items-center gap-2 hover:bg-white hover:text-black">
+      <svg class="w-5 h-5" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> Listen Now
+    </button>
+  </div>
+  <div class="bg-neutral-900 rounded-2xl shadow-lg flex flex-col items-center text-center p-6">
+    <img src="images/jahdiel-saks.jpg" alt="Saks Fifth Avenue" class="rounded-xl mb-4 w-full object-cover" />
+    <h3 class="text-xl font-bold mb-2">Style Advisor</h3>
+    <p class="text-gray-400 mb-4">At Saks Fifth Avenue Beachwood, OH, Jahdi’el brings fashion expertise as a trusted Style Advisor.</p>
+    <button class="border border-gray-600 rounded-2xl text-white px-6 py-3 flex items-center gap-2 hover:bg-white hover:text-black">Book a Session</button>
+  </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="p-6 sm:p-12 bg-neutral-900 text-center">
+  <h2 class="text-2xl sm:text-3xl font-bold mb-4">Subscribe to Newsletter</h2>
+  <form id="newsletter-form" class="flex flex-col sm:flex-row justify-center gap-4">
+    <input type="email" id="mc-email" placeholder="Enter your email" class="p-3 rounded-lg text-black" required />
+    <button type="submit" class="bg-white text-black rounded-lg px-6 py-3 font-semibold hover:bg-gray-200">Subscribe</button>
+  </form>
+  <p id="newsletter-message" class="mt-2"></p>
+</section>
+
+<!-- Booking Section -->
+<section class="p-6 sm:p-12 bg-black text-center">
+  <h2 class="text-2xl sm:text-3xl font-bold mb-4">Book a Session</h2>
+  <form id="booking-form" class="flex flex-col gap-4 max-w-xl mx-auto">
+    <input type="text" id="booking-name" placeholder="Your Name" class="p-3 rounded-lg text-black" required />
+    <input type="email" id="booking-email" placeholder="Your Email" class="p-3 rounded-lg text-black" required />
+    <textarea id="booking-message" placeholder="Your Booking Details" class="p-3 rounded-lg text-black" required></textarea>
+    <button type="submit" class="bg-white text-black rounded-lg px-6 py-3 font-semibold hover:bg-gray-200">Send Inquiry</button>
+  </form>
+  <p id="booking-msg" class="mt-2"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

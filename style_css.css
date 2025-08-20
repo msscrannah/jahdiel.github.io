@@ -1,0 +1,17 @@
+/* style.css */
+
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+input, textarea {
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  box-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
